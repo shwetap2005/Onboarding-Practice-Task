@@ -28,7 +28,7 @@ function QueueSidebar({ counts }: QueueSidebarProps) {
             <span>{item.label}</span>
 
             <span className="queue-badge">
-              {counts[item.key] === null ? '…' : counts[item.key]}
+                {counts[item.key] === null ? '…' : counts[item.key]}
             </span>
           </div>
         ))}
