@@ -31,3 +31,7 @@ desktop.ini
 
 # Full downloaded HPO dataset
 Task-2/tests/data/hp.json
+
+# Node.js and frontend build files
+node_modules/
+dist/
