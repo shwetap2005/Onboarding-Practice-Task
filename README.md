@@ -13,7 +13,7 @@ Tasks are organized into separate folders for easy navigation.
 | Task 1 | To be updated | Completed |
 | Task 2 | To be updated | Completed |
 | Task 3 | To be updated | Completed |
-| Task 4 | To be updated | Pending |
+| Task 4 | To be updated | Completed |
 
 ## Guidelines
 
